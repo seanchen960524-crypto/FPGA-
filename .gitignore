@@ -1,0 +1,31 @@
+# Vivado generated / build outputs
+project_I2C/project_I2C.runs/
+project_I2C/project_I2C.cache/
+project_I2C/project_I2C.gen/
+project_I2C/project_I2C.hw/
+project_I2C/project_I2C.sim/
+project_I2C/project_I2C.ip_user_files/
+project_I2C/.Xil/
+*.bit
+*.dcp
+*.ltx
+*.pb
+*.rpx
+*.str
+*.jou
+*.log
+hs_err_pid*.log
+vivado*.backup.*
+.Xil/
+__pycache__/
+*.pyc
+
+# Local backups / archives
+*.bak
+*.prev
+*.prev[0-9]*
+*.zip
+*.bak_before_split
+*.bak_*
+i2c_pins.xdc.prev_uart
+last_frame.ppm
